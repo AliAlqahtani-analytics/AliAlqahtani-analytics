@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm Ali Alqahtani 👋
 
-<!--
-**AliAlqahtani-analytics/AliAlqahtani-analytics** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Information Systems & Data Science Graduate** | **FinTech, Data Analytics & AI Enthusiast**  
+📍 Saudi Arabia *(Open to Relocation)* | 🎓 B.Sc. in Information Systems (Data Science Track) — King Khalid University
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 About Me
+- 🎯 Focused on building data-driven solutions in **FinTech**, **Data Science**, and **Business Intelligence**.
+- 📊 Experienced in transforming raw data into actionable insights, interactive dashboards, and automated workflows.
+- 🌱 Currently expanding my expertise in financial data analysis, computer vision, and AI-powered applications.
+- 📫 Reach me at: **ali.saad.alqahtani@outlook.com** | [LinkedIn](https://www.linkedin.com/in/ali-alqahtani-ds)
+
+---
+
+### 🛠️ Tech Stack & Tools
+- **Languages & Data:** Python, SQL, Pandas, OpenPyXL
+- **BI & Visualization:** Power BI, Tableau
+- **Databases & Cloud:** SQLite, Firebase, Google Cloud Firestore
+- **App & Automation:** Flutter, GetX, Telegram Bot API, OpenCV, EasyOCR
+- **Tools:** Git, GitHub, VS Code, Jupyter Notebook
+
+---
+
+### 📌 Featured Projects
+- **MarineGuard AI** *(Collaborator)* — Computer vision pipeline for marine debris detection (YOLO format, dataset unification & benchmarking across SeaClear, CleanSea, and TrashCan).
+- **Interactive Retail Sales Dashboard** — End-to-end Power BI dashboard analyzing regional sales, profitability, and shipping performance using the Superstore Sales dataset.
+- **Traffic Violations Automation Bot** — Python & Telegram bot backed by SQLite and OCR (EasyOCR/OpenCV) to parse violation screenshots and schedule monthly payments.
+- **EduBridge** — Cross-platform student training management app built with Flutter, Firebase, Google Cloud Firestore, and GetX.
+
+---
+
+### 🏆 Certifications
+- **Associate Certified Analytics Professional** — LEORON Institute & King Khalid University
+- **AI & ChatGPT Certification** — National University of Singapore (NUS)
