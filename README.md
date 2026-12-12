@@ -23,10 +23,10 @@
 ---
 
 ### 📌 Featured Projects
-- **MarineGuard AI** *(Collaborator)* — Computer vision pipeline for marine debris detection (YOLO format, dataset unification & benchmarking across SeaClear, CleanSea, and TrashCan).
+- **[MarineGuard AI](https://github.com/riri242/Marine-Guard-AI)** *(Collaborator)* | [Live Demo](https://marineguard-techorbit.streamlit.app/) — Computer vision pipeline for marine debris detection (YOLO format, dataset unification & benchmarking across SeaClear, CleanSea, and TrashCan).
+- **[EduBridge](https://github.com/ahmad-al-qmyshan/EduBridge)** — Cross-platform student training management app built with Flutter, Firebase, Google Cloud Firestore, and GetX.
 - **Interactive Retail Sales Dashboard** — End-to-end Power BI dashboard analyzing regional sales, profitability, and shipping performance using the Superstore Sales dataset.
 - **Traffic Violations Automation Bot** — Python & Telegram bot backed by SQLite and OCR (EasyOCR/OpenCV) to parse violation screenshots and schedule monthly payments.
-- **EduBridge** — Cross-platform student training management app built with Flutter, Firebase, Google Cloud Firestore, and GetX.
 
 ---
 
