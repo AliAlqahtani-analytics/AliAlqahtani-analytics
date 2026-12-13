@@ -1,35 +1,37 @@
-# Hi, I'm Ali Alqahtani 👋
+# Hi, I'm Ali Saad Alqahtani 👋
 
-**Information Systems & Data Science Graduate** | **FinTech, Data Analytics & AI Enthusiast**  
-📍 Saudi Arabia *(Open to Relocation)* | 🎓 B.Sc. in Information Systems (Data Science Track) — King Khalid University
+**Information Systems & Data Science Graduate** | **Data Analytics · AI · FinTech Automation**  
+B.Sc. in Information Systems (Data Science Track), King Khalid University — **4.35 / 5.00 GPA (Second Honors)**  
+📍 Saudi Arabia (Open to Relocation)
 
----
-
-### 🚀 About Me
-- 🎯 Focused on building data-driven solutions in **FinTech**, **Data Science**, and **Business Intelligence**.
-- 📊 Experienced in transforming raw data into actionable insights, interactive dashboards, and automated workflows.
-- 🌱 Currently expanding my expertise in financial data analysis, computer vision, and AI-powered applications.
-- 📫 Reach me at: **ali.saad.alqahtani@outlook.com** | [LinkedIn](https://www.linkedin.com/in/ali-alqahtani-ds)
+[![Portfolio](https://img.shields.io/badge/Portfolio-alialqahtani--analytics.github.io-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://alialqahtani-analytics.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ali_Alqahtani-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ali-alqahtani-ds)
+[![Email](https://img.shields.io/badge/Email-Outlook-2563eb?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:ali.saad.alqahtani@outlook.com)
 
 ---
 
-### 🛠️ Tech Stack & Tools
-- **Languages & Data:** Python, SQL, Pandas, OpenPyXL
-- **BI & Visualization:** Power BI, Tableau
-- **Databases & Cloud:** SQLite, Firebase, Google Cloud Firestore
-- **App & Automation:** Flutter, GetX, Telegram Bot API, OpenCV, EasyOCR
-- **Tools:** Git, GitHub, VS Code, Jupyter Notebook
+### 🚀 Featured Projects
+
+| Project | Focus | Highlights | Links |
+| :--- | :--- | :--- | :--- |
+| **MarineGuard AI** | Computer Vision · Data QA | Unified **3,018** underwater images (3,444 boxes) into YOLO format; benchmarked YOLO26n vs. 4 human reviewers (**43.0× CPU speedup**). | [Live Demo](https://marineguard-techorbit.streamlit.app/) · [Repo](https://github.com/riri242/Marine-Guard-AI) |
+| **Traffic Violations Settlement & Payment Assistant** *(In Progress)* | FinTech · Automation | Python personal-finance tool using SQLite, Pandas, OpenPyXL & EasyOCR/OpenCV to parse notices, track deadlines, and schedule payday-aligned payments. | *Private Repo (Active Development)* |
+| **Interactive Retail Sales Dashboard** | Business Intelligence | End-to-end Power BI dashboard & executive report analyzing ~10,000 retail transactions, DAX KPIs, and profitability drivers. | [Repo](https://github.com/AliAlqahtani-analytics/Superstore-Sales-PowerBI-Dashboard) · [Report](https://github.com/AliAlqahtani-analytics/Superstore-Sales-PowerBI-Dashboard/blob/main/Superstore_Sales_Report.pdf) |
+| **EduBridge** | Cross-Platform App | Senior capstone training management platform built with Flutter, GetX, Firebase, and Cloud Firestore. | [Repo](https://github.com/ahmad-al-qmyshan/EduBridge) |
 
 ---
 
-### 📌 Featured Projects
-- **[MarineGuard AI](https://github.com/riri242/Marine-Guard-AI)** *(Collaborator)* | [Live Demo](https://marineguard-techorbit.streamlit.app/) — Computer vision pipeline for marine debris detection (YOLO format, dataset unification & benchmarking across SeaClear, CleanSea, and TrashCan).
-- **[EduBridge](https://github.com/ahmad-al-qmyshan/EduBridge)** — Cross-platform student training management app built with Flutter, Firebase, Google Cloud Firestore, and GetX.
-- **[Interactive Retail Sales Dashboard](https://github.com/AliAlqahtani-analytics/Superstore-Sales-PowerBI-Dashboard)** — End-to-end Power BI dashboard analyzing regional sales, profitability, and shipping performance using the Superstore Sales dataset.
-- **Traffic Violations Automation Bot** *(In Progress)* — Python & Telegram bot backed by SQLite and OCR (EasyOCR/OpenCV) to parse violation screenshots and schedule monthly payments.
+### 🛠 Technical Toolkit
+
+* **Data & Analytics:** Python · SQL · Pandas · PySpark · Scikit-Learn · XGBoost · Data Preprocessing · EDA
+* **AI & Computer Vision:** YOLO · OpenCV · EasyOCR · Dataset QA · Model Benchmarking
+* **BI, Databases & Automation:** Power BI · Tableau · SQLite · MongoDB · OpenPyXL · Streamlit
+* **Development & Tools:** Flutter · Firebase · Cloud Firestore · Git · GitHub · VS Code · Jupyter Notebook
 
 ---
 
-### 🏆 Certifications
-- **Associate Certified Analytics Professional** — LEORON Institute & King Khalid University
-- **AI & ChatGPT Certification** — National University of Singapore (NUS)
+### 📜 Credentials
+* **Samsung Innovation Campus — AI Track** (Dec 2026)
+* **Blockchain Technology Fundamentals** — King Khalid University (Aug 2026)
+* **AI and ChatGPT Certification** — National University of Singapore (Sep 2025)
+* **Associate Certified Analytics Professional** — LEORON Institute & KKU (Aug 2025)
