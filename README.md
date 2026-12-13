@@ -21,17 +21,19 @@ B.Sc. in Information Systems (Data Science Track), King Khalid University — **
 
 ---
 
-### 🛠 Technical Toolkit
+### 🛠 Skills & Tools
 
-* **Data & Analytics:** Python · SQL · Pandas · PySpark · Scikit-Learn · XGBoost · Data Preprocessing · EDA
+* **Data & Analytics:** Python · SQL · Pandas · Data Preprocessing · EDA
 * **AI & Computer Vision:** YOLO · OpenCV · EasyOCR · Dataset QA · Model Benchmarking
-* **BI, Databases & Automation:** Power BI · Tableau · SQLite · MongoDB · OpenPyXL · Streamlit
+* **BI, Databases & Automation:** Power BI · Tableau · SQLite · OpenPyXL · Streamlit
 * **Development & Tools:** Flutter · Firebase · Cloud Firestore · Git · GitHub · VS Code · Jupyter Notebook
 
 ---
 
-### 📜 Credentials
-* **Samsung Innovation Campus — AI Track** (Dec 2026)
-* **Blockchain Technology Fundamentals** — King Khalid University (Aug 2026)
-* **AI and ChatGPT Certification** — National University of Singapore (Sep 2025)
-* **Associate Certified Analytics Professional** — LEORON Institute & KKU (Aug 2025)
+### 📜 Certifications
+
+* **AI and ChatGPT Certificate of Completion** — *National University of Singapore (NUS) School of Computing* (Issued Sep 2025)  
+  Successfully completed the AI and ChatGPT certification program from the National University of Singapore (NUS) School of Computing.
+* **Associate Certified Analytics Professional - 40 Hours Training Program** — *LEORON Institute* (Issued Aug 2025 · Credential ID: `2025/182202`)  
+  Successfully completed a 40-hour intensive training program focused on data analytics and problem-solving, issued by LEORON Institute in collaboration with King Khalid University.
+* **Blockchain Technology Fundamentals Workshop** — *Accounting Technology Center, King Khalid University* (Aug 2026)
