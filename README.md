@@ -32,8 +32,6 @@ B.Sc. in Information Systems (Data Science Track), King Khalid University — **
 
 ### 📜 Certifications
 
-* **AI and ChatGPT Certificate of Completion** — *National University of Singapore (NUS) School of Computing* (Issued Sep 2025)  
-  Successfully completed the AI and ChatGPT certification program from the National University of Singapore (NUS) School of Computing.
-* **Associate Certified Analytics Professional - 40 Hours Training Program** — *LEORON Institute* (Issued Aug 2025 · Credential ID: `2025/182202`)  
-  Successfully completed a 40-hour intensive training program focused on data analytics and problem-solving, issued by LEORON Institute in collaboration with King Khalid University.
-* **Blockchain Technology Fundamentals Workshop** — *Accounting Technology Center, King Khalid University* (Aug 2026)
+* **Blockchain Technology Fundamentals Workshop** — King Khalid University *(Aug 2026)*
+* **AI and ChatGPT Certificate of Completion** — National University of Singapore (NUS) *(Sep 2025)*
+* **Associate Certified Analytics Professional (40-Hour Training)** — LEORON Institute & KKU *(Aug 2025)*
